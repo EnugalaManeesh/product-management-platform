@@ -1,0 +1,1 @@
+export default function NotFound(){return <div className='card'><h3>404 - Not Found</h3></div>}

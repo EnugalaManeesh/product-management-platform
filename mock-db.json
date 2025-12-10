@@ -1,0 +1,11 @@
+{
+  "users": [
+    { "id": 1, "email": "manager@slooze.xyz", "password": "pass123", "role": "Manager", "name": "Manager One" },
+    { "id": 2, "email": "store@slooze.xyz", "password": "pass123", "role": "Store Keeper", "name": "Keeper One" }
+  ],
+  "products": [
+    { "id": 1, "name": "Wheat", "sku": "WHT-001", "unit": "kg", "qty": 500 },
+    { "id": 2, "name": "Rice", "sku": "RCE-001", "unit": "kg", "qty": 1200 },
+    { "id": 3, "name": "Sugar", "sku": "SGR-001", "unit": "kg", "qty": 300 }
+  ]
+}

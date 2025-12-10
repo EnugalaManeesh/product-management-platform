@@ -1,0 +1,1 @@
+export default function Unauthorized(){return <div className='card'><h3>Unauthorized</h3><p>You don't have access to this page.</p></div>}
